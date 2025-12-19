@@ -1,0 +1,13 @@
+﻿{
+  "Name": "RankNationGoldSilverBro…",
+  "Type": "Element",
+  "Id": "BVVFtlhPtEGibE9pSo9c0Q",
+  "Reference": "nKblZg9p-ECqQHDRm3Jg9A/BVVFtlhPtEGibE9pSo9c0Q",
+  "ParentRef": "nKblZg9p-ECqQHDRm3Jg9A/9kfX6C8_Y06g8LyTGxDZQA",
+  "Created": "2025-12-18T19:40:08.0303815Z",
+  "Updated": "2025-12-18T19:40:08.0303815Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.22.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
